@@ -1,0 +1,13 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-dotenv==1.0.1
+polygon-api-client==1.14.2
+numpy==2.2.1
+pandas==2.2.3
+arch==7.2.0
+scipy==1.15.0
+httpx==0.28.1
+
+apscheduler==3.10.4
+boto3==1.36.2
+pydantic==2.10.4
