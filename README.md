@@ -48,6 +48,20 @@ Full tech inventory: see [CLAUDE.md](CLAUDE.md). Section-by-section feature docs
 
 ---
 
+## Screenshots
+
+### Alpha Scanner — ranked trade plans
+Universe scan across DOW30 + NASDAQ100, each row a ready-to-execute plan with entry, multi-method stop, three targets, position size, and confluence score.
+
+![Alpha Scanner](docs/screenshots/alpha-scanner.png)
+
+### Monte Carlo — probability cone & target analysis
+GBM + Merton jump-diffusion paths with antithetic variates and stratified sampling. Outputs a probability cone, distribution histogram, VaR/CVaR at user-chosen confidence, and target-hit probability by date.
+
+![Monte Carlo](docs/screenshots/monte-carlo.png)
+
+---
+
 ## A few of the things I'm proud of
 
 ### Composite signal engine
